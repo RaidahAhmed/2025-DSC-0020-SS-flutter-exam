@@ -12,7 +12,7 @@ void main() {
   }
 
 //b)
-  // Start at 1, continue while i is less than or equal to 5
+  // Start at 1, continue while i is less than or equal to 3
   // Increase i by 1 after every repetition
   for (int i = 1; i <= 3; i++) {
     print(i);
